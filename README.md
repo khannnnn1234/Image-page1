@@ -1,2 +1,2 @@
 # Image-page1
-Index.html
+add Index.html
